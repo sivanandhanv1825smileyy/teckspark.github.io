@@ -1,0 +1,157 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechSpark 2027</title>
+
+<style>
+/* EDIT ZONE 1: COLOURS AND FONTS */
+:root {
+  --main-color: #4C1D95;
+  --background-color: #F5F3FF;
+  --accent-color: #BE185D;
+  --text-color: #1F2937;
+  --heading-font: "Trebuchet MS", sans-serif;
+  --body-font: Verdana, sans-serif;
+  --corner: 12px;
+
+  /* EDIT ZONE 2: ANIMATION */
+  --fade-time: 0.8s;
+  --fade-distance: 40px;
+  --hover-time: 0.3s;
+  --hover-lift: -8px;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
+h1, h2, h3 {
+  font-family: var(--heading-font);
+}
+
+header {
+  background: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: var(--main-color);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: var(--text-color);
+}
+
+nav a:hover {
+  color: var(--accent-color);
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(var(--fade-distance));
+  transition: opacity var(--fade-time),
+              transform var(--fade-time);
+}
+
+section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero {
+  background: var(--main-color);
+  color: white;
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--accent-color);
+  color: white;
+  padding: 12px 25px;
+  border-radius: var(--corner);
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background: var(--main-color);
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about-box {
+  background: white;
+  padding: 25px;
+  border-radius: var(--corner);
+}
+
+.events {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: var(--corner);
+  transition: transform var(--hover-time);
+}
+
+.card:hover {
+  transform: translateY(var(--hover-lift));
+}
+
+.card h3 {
+  color: var(--main-color);
+}
+
+.timeline {
+  max-width: 600px;
+  margin: auto;
+}
+
+.timeline-item {
+  background: white;
+  padding: 15px;
+  margin: 15px;
+  border-radius: var(--corner);
+  border-left: 5px solid var(--accent-color);
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin:
